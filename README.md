@@ -54,6 +54,7 @@ For an already-running OMP session, run `/reload-plugins` after installation.
 - [`demo-on-pr`](plugins/skills-set/skills/demo-on-pr/SKILL.md) — Screenshot a change actually running and embed the images in a GitHub pull request description.
 - [`drawing-ascii-diagrams`](plugins/skills-set/skills/drawing-ascii-diagrams/SKILL.md) — Draw ASCII flows, trees, tables, and boxes whose edges and connectors line up.
 - [`kent-slidev`](plugins/skills-set/skills/kent-slidev/SKILL.md) — Create and refine Slidev presentations in Kent's preferred working style.
+- [`omp-browser-connections`](plugins/skills-set/skills/omp-browser-connections/SKILL.md) — List live browser relay connections and identify connected OMP sessions.
 - [`skillset-smith`](plugins/skills-set/skills/skillset-smith/SKILL.md) — Create or update personal skills from the current session and open a pull request.
 
 ## Privacy
